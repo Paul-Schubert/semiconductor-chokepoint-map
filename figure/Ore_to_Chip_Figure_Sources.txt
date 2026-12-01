@@ -1,0 +1,23 @@
+Sources for "The semiconductor supply chain from resource extraction to finished chip"
+Numbers match the small numbers on each box in the figure. Boxes marked † describe standard industry steps that no listed source documents.
+
+1. Center for Security and Emerging Technology (CSET). Semiconductor supply chain dataset (inputs, providers, provision, sequence and stages tables). CSET analysis of TechInsights data, 2019–2025; data published by TechInsights on July 3, 2026. See also CSET, The Semiconductor Supply Chain (2021). https://cset.georgetown.edu/publication/the-semiconductor-supply-chain/
+2. Semiconductor Industry Association. Comments on the Polysilicon Section 232 Investigation (BIS-2025-0028). August 6, 2025. https://www.semiconductors.org/wp-content/uploads/2025/08/Semiconductor-Industry-Association-SIA-Comments-Polysilicon-Section-232-Investigation.pdf
+3. Chalamala, Babu. Manufacturing of Silicon Materials for Microelectronics and Solar PV. Sandia National Laboratories, SAND2018-1390PE. https://www.osti.gov/servlets/purl/1497235
+4. U.S. Geological Survey. "Quartz Crystal (Industrial)." In Mineral Commodity Summaries 2026. https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-quartz.pdf
+5. U.S. Geological Survey. "Gallium." In Mineral Commodity Summaries 2026. https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-gallium.pdf
+6. U.S. Geological Survey. "Indium." In Mineral Commodity Summaries 2026. https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-indium.pdf
+7. U.S. Geological Survey. "Arsenic." In Mineral Commodity Summaries 2026. https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-arsenic.pdf
+8. U.S. Geological Survey. "Germanium." In Mineral Commodity Summaries 2026. https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-germanium.pdf
+9. U.S. Geological Survey. "Silicon." In Mineral Commodity Summaries 2026. https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-silicon.pdf
+10. U.S. Geological Survey. "Fluorspar." In Mineral Commodity Summaries 2026. https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-fluorspar.pdf
+11. U.S. Geological Survey. "Helium." In Mineral Commodity Summaries 2026. https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-helium.pdf
+12. U.S. Geological Survey. "Tungsten." In Mineral Commodity Summaries 2026. https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-tungsten.pdf
+13. U.S. Geological Survey. "Tantalum." In Mineral Commodity Summaries 2026. https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-tantalum.pdf
+14. U.S. Geological Survey. "Zirconium and Hafnium." In Mineral Commodity Summaries 2026. https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-zirconium-hafnium.pdf
+15. U.S. Geological Survey. "Rare Earths." In Mineral Commodity Summaries 2026. https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-rare-earths.pdf
+16. U.S. Geological Survey. Rare Earths Statistics and Information (web page). https://www.usgs.gov/centers/national-minerals-information-center/rare-earths-statistics-and-information
+17. Congressional Research Service. Rare Earth Elements and U.S. Supply Chains. IF13171, June 12, 2026. https://www.everycrsreport.com/reports/IF13171.html
+18. Heidelberg Instruments. Photomask Production (web page). https://heidelberg-instruments.com/applications/photomasks/
+19. Tianxia Gongchang Research. China Semiconductor Photoresist 2026: A Five-Generation Climb from i-line, KrF, ArF to EUV. June 19, 2026. https://faxiangongchang.com/en/reports/china-photoresist-2026
+20. Semiconductor Industry Association and Boston Consulting Group. Emerging Resilience in the Semiconductor Supply Chain. May 2024.
