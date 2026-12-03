@@ -2,7 +2,7 @@
 
 Interactive map of the semiconductor supply chain, from resource extraction to finished chip, seen from a U.S. vantage point.
 
-**Try it:** https://paul-schubert.github.io/semiconductor-chokepoint-map/
+**Try it:** https://schubey.github.io/semiconductor-chokepoint-map/
 
 ## Views
 
